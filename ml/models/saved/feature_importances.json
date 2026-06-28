@@ -1,0 +1,366 @@
+{
+  "MARRIAGE": [
+    {
+      "feature": "new_joint_payee_detected",
+      "importance": 0.2219,
+      "label": "New Joint Payee"
+    },
+    {
+      "feature": "jewellery_spend_90d",
+      "importance": 0.2064,
+      "label": "Jewellery Spend (90d)"
+    },
+    {
+      "feature": "hotel_travel_spike",
+      "importance": 0.0455,
+      "label": "Hotel/Travel Spike"
+    },
+    {
+      "feature": "new_emi_detected",
+      "importance": 0.0451,
+      "label": "New EMI Detected"
+    },
+    {
+      "feature": "salary_gap_days",
+      "importance": 0.0428,
+      "label": "Days Since Last Salary"
+    },
+    {
+      "feature": "medical_spend_30d",
+      "importance": 0.0401,
+      "label": "Medical Spend (30d)"
+    },
+    {
+      "feature": "emi_total_monthly",
+      "importance": 0.0351,
+      "label": "Total Monthly EMI"
+    },
+    {
+      "feature": "salary_trend",
+      "importance": 0.0333,
+      "label": "Salary Trend (%)"
+    },
+    {
+      "feature": "rental_payment_stopped",
+      "importance": 0.0326,
+      "label": "Rental Payment Stopped"
+    },
+    {
+      "feature": "upi_frequency_30d",
+      "importance": 0.0316,
+      "label": "UPI Frequency (30d)"
+    }
+  ],
+  "NEW_CHILD": [
+    {
+      "feature": "medical_spend_90d",
+      "importance": 0.1144,
+      "label": "Medical Spend (90d)"
+    },
+    {
+      "feature": "medical_spend_7d",
+      "importance": 0.0934,
+      "label": "Medical Spend (7d)"
+    },
+    {
+      "feature": "hotel_travel_spike",
+      "importance": 0.0845,
+      "label": "Hotel/Travel Spike"
+    },
+    {
+      "feature": "emi_to_income_ratio",
+      "importance": 0.0688,
+      "label": "EMI-to-Income Ratio"
+    },
+    {
+      "feature": "emi_count",
+      "importance": 0.0647,
+      "label": "EMI Count"
+    },
+    {
+      "feature": "upi_frequency_30d",
+      "importance": 0.0629,
+      "label": "UPI Frequency (30d)"
+    },
+    {
+      "feature": "salary_gap_days",
+      "importance": 0.0582,
+      "label": "Days Since Last Salary"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.0569,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "emi_total_monthly",
+      "importance": 0.0477,
+      "label": "Total Monthly EMI"
+    },
+    {
+      "feature": "medical_spend_30d",
+      "importance": 0.0473,
+      "label": "Medical Spend (30d)"
+    }
+  ],
+  "JOB_LOSS": [
+    {
+      "feature": "salary_active",
+      "importance": 0.355,
+      "label": "Salary Active"
+    },
+    {
+      "feature": "salary_gap_days",
+      "importance": 0.3309,
+      "label": "Days Since Last Salary"
+    },
+    {
+      "feature": "avg_monthly_income_3m",
+      "importance": 0.0751,
+      "label": "Avg Monthly Income (3m)"
+    },
+    {
+      "feature": "new_emi_detected",
+      "importance": 0.0585,
+      "label": "New EMI Detected"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.0471,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "emi_to_income_ratio",
+      "importance": 0.0424,
+      "label": "EMI-to-Income Ratio"
+    },
+    {
+      "feature": "emi_count",
+      "importance": 0.0383,
+      "label": "EMI Count"
+    },
+    {
+      "feature": "upi_adoption_trend",
+      "importance": 0.0332,
+      "label": "UPI Adoption Trend"
+    },
+    {
+      "feature": "salary_trend",
+      "importance": 0.0154,
+      "label": "Salary Trend (%)"
+    },
+    {
+      "feature": "last_salary_amount",
+      "importance": 0.0042,
+      "label": "Last Salary Amount"
+    }
+  ],
+  "HOME_PURCHASE": [
+    {
+      "feature": "large_real_estate_transfer",
+      "importance": 0.3494,
+      "label": "Large Real Estate Transfer"
+    },
+    {
+      "feature": "emi_to_income_ratio",
+      "importance": 0.1353,
+      "label": "EMI-to-Income Ratio"
+    },
+    {
+      "feature": "utility_new_connection",
+      "importance": 0.0929,
+      "label": "New Utility Connection"
+    },
+    {
+      "feature": "emi_total_monthly",
+      "importance": 0.0884,
+      "label": "Total Monthly EMI"
+    },
+    {
+      "feature": "emi_count",
+      "importance": 0.0484,
+      "label": "EMI Count"
+    },
+    {
+      "feature": "salary_trend",
+      "importance": 0.041,
+      "label": "Salary Trend (%)"
+    },
+    {
+      "feature": "upi_frequency_30d",
+      "importance": 0.0321,
+      "label": "UPI Frequency (30d)"
+    },
+    {
+      "feature": "hotel_travel_spike",
+      "importance": 0.0287,
+      "label": "Hotel/Travel Spike"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.0272,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "avg_monthly_income_3m",
+      "importance": 0.0233,
+      "label": "Avg Monthly Income (3m)"
+    }
+  ],
+  "EDUCATION_START": [
+    {
+      "feature": "new_education_payee",
+      "importance": 0.2909,
+      "label": "New Education Payee"
+    },
+    {
+      "feature": "education_spend_90d",
+      "importance": 0.1911,
+      "label": "Education Spend (90d)"
+    },
+    {
+      "feature": "education_fee_pattern",
+      "importance": 0.0532,
+      "label": "Education Fee Pattern"
+    },
+    {
+      "feature": "yono_sessions_30d",
+      "importance": 0.0386,
+      "label": "YONO Sessions (30d)"
+    },
+    {
+      "feature": "emi_total_monthly",
+      "importance": 0.0378,
+      "label": "Total Monthly EMI"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.0377,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "emi_count",
+      "importance": 0.036,
+      "label": "EMI Count"
+    },
+    {
+      "feature": "new_emi_detected",
+      "importance": 0.0314,
+      "label": "New EMI Detected"
+    },
+    {
+      "feature": "rental_payment_stopped",
+      "importance": 0.0287,
+      "label": "Rental Payment Stopped"
+    },
+    {
+      "feature": "upi_frequency_30d",
+      "importance": 0.0287,
+      "label": "UPI Frequency (30d)"
+    }
+  ],
+  "DIGITAL_ADOPTION": [
+    {
+      "feature": "upi_adoption_trend",
+      "importance": 0.4479,
+      "label": "UPI Adoption Trend"
+    },
+    {
+      "feature": "upi_frequency_30d",
+      "importance": 0.1299,
+      "label": "UPI Frequency (30d)"
+    },
+    {
+      "feature": "hotel_travel_spike",
+      "importance": 0.0648,
+      "label": "Hotel/Travel Spike"
+    },
+    {
+      "feature": "last_salary_amount",
+      "importance": 0.0463,
+      "label": "Last Salary Amount"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.032,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "medical_spend_30d",
+      "importance": 0.0294,
+      "label": "Medical Spend (30d)"
+    },
+    {
+      "feature": "new_emi_detected",
+      "importance": 0.0261,
+      "label": "New EMI Detected"
+    },
+    {
+      "feature": "yono_sessions_30d",
+      "importance": 0.025,
+      "label": "YONO Sessions (30d)"
+    },
+    {
+      "feature": "emi_to_income_ratio",
+      "importance": 0.0218,
+      "label": "EMI-to-Income Ratio"
+    },
+    {
+      "feature": "jewellery_spend_90d",
+      "importance": 0.0216,
+      "label": "Jewellery Spend (90d)"
+    }
+  ],
+  "TRAVEL_PATTERN": [
+    {
+      "feature": "hotel_travel_spike",
+      "importance": 0.7331,
+      "label": "Hotel/Travel Spike"
+    },
+    {
+      "feature": "education_spend_30d",
+      "importance": 0.0472,
+      "label": "Education Spend (30d)"
+    },
+    {
+      "feature": "emi_total_monthly",
+      "importance": 0.0318,
+      "label": "Total Monthly EMI"
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "importance": 0.027,
+      "label": "Avg Monthly Spend"
+    },
+    {
+      "feature": "salary_gap_days",
+      "importance": 0.0169,
+      "label": "Days Since Last Salary"
+    },
+    {
+      "feature": "last_salary_amount",
+      "importance": 0.0166,
+      "label": "Last Salary Amount"
+    },
+    {
+      "feature": "salary_trend",
+      "importance": 0.0155,
+      "label": "Salary Trend (%)"
+    },
+    {
+      "feature": "medical_spend_90d",
+      "importance": 0.0154,
+      "label": "Medical Spend (90d)"
+    },
+    {
+      "feature": "medical_spend_30d",
+      "importance": 0.0133,
+      "label": "Medical Spend (30d)"
+    },
+    {
+      "feature": "emi_to_income_ratio",
+      "importance": 0.0132,
+      "label": "EMI-to-Income Ratio"
+    }
+  ]
+}

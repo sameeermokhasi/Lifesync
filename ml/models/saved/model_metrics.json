@@ -1,0 +1,51 @@
+{
+  "MARRIAGE": {
+    "precision": 0.9222,
+    "recall": 0.6571,
+    "f1": 0.7398,
+    "samples": 35,
+    "total": 500
+  },
+  "NEW_CHILD": {
+    "precision": 0.6833,
+    "recall": 0.36,
+    "f1": 0.4619,
+    "samples": 25,
+    "total": 500
+  },
+  "JOB_LOSS": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "samples": 25,
+    "total": 500
+  },
+  "HOME_PURCHASE": {
+    "precision": 0.8972,
+    "recall": 0.8679,
+    "f1": 0.8712,
+    "samples": 36,
+    "total": 500
+  },
+  "EDUCATION_START": {
+    "precision": 0.95,
+    "recall": 0.6867,
+    "f1": 0.7952,
+    "samples": 29,
+    "total": 500
+  },
+  "DIGITAL_ADOPTION": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "samples": 139,
+    "total": 500
+  },
+  "TRAVEL_PATTERN": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "samples": 65,
+    "total": 500
+  }
+}
